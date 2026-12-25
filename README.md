@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Launchr icon"></p>
+
 # Launchr
 
 Landing Page plus Waitlist für Produkt-Launches, bei der die Leute auf der
